@@ -1,0 +1,466 @@
+WEBVTT
+
+00:00:02.200 --> 00:00:05.683
+Chapter 1. Data Storage and Memory.
+
+00:00:07.533 --> 00:00:10.737
+Computer memory is like the computer's brain.
+
+00:00:11.087 --> 00:00:13.827
+It helps the computer to remember things.
+
+00:00:14.177 --> 00:00:17.711
+Just like we remember our favourite stories or games,
+
+00:00:17.711 --> 00:00:21.979
+the computer needs memory to remember its tasks and information.
+
+00:00:23.829 --> 00:00:25.222
+Learning Outcomes.
+
+00:00:25.572 --> 00:00:28.963
+Understand the meaning of data and information.
+
+00:00:29.313 --> 00:00:32.470
+Know about computer memory and its types.
+
+00:00:32.820 --> 00:00:36.211
+Learn types of storage devices and their uses.
+
+00:00:38.061 --> 00:00:43.324
+Tia, Have you ever wondered how a computer remembers all our games and pictures?
+
+00:00:43.674 --> 00:00:48.087
+I'm not sure, Niha. How does it do that?
+
+00:00:48.437 --> 00:00:54.300
+Well, it's like how we keep our toys safe in boxes, a computer has a storage place.
+
+00:00:54.650 --> 00:01:02.665
+Oh, I get it, Niha. So, the computer has special places to keep its things?
+
+00:01:03.015 --> 00:01:07.080
+Exactly, Tia! We'll learn more about it and how it works.
+
+00:01:07.430 --> 00:01:13.347
+That sounds interesting, Niha. Let's explore it together!
+
+00:01:15.197 --> 00:01:17.472
+Data vs Information
+
+00:01:17.822 --> 00:01:21.770
+Data refers to raw facts in unprocessed form.
+
+00:01:22.120 --> 00:01:26.160
+The word "data" is a plural form of "datum".
+
+00:01:26.510 --> 00:01:32.399
+When data is processed, organized, structured or presented in a meaningful way,
+
+00:01:32.399 --> 00:01:35.008
+then it is called as "Information".
+
+00:01:36.858 --> 00:01:39.273
+It is not enough to have data.
+
+00:01:39.623 --> 00:01:42.224
+Data themselves is useless.
+
+00:01:42.574 --> 00:01:48.379
+But when this data is processed, it becomes useful and can be called as Information.
+
+00:01:50.229 --> 00:01:51.390
+Example
+
+00:01:51.740 --> 00:01:55.594
+We know that CPU is the brain of a computer.
+
+00:01:55.944 --> 00:01:58.917
+It controls all the functions of a computer.
+
+00:01:59.267 --> 00:02:02.239
+It processes data and gives results.
+
+00:02:04.089 --> 00:02:07.154
+Computers can store large amounts of data.
+
+00:02:07.504 --> 00:02:10.104
+We can retrieve the data as we need it.
+
+00:02:11.954 --> 00:02:12.930
+MEMORY
+
+00:02:13.280 --> 00:02:16.902
+Computer memory is very similar to the human brain.
+
+00:02:17.252 --> 00:02:20.874
+It is used to store data and instructions given to it.
+
+00:02:21.224 --> 00:02:25.729
+It can store the information either temporarily or permanently.
+
+00:02:27.579 --> 00:02:32.641
+In computers, memory is a device that is used to store information.
+
+00:02:32.991 --> 00:02:36.195
+A computer can store the program in its memory.
+
+00:02:36.545 --> 00:02:39.472
+When a certain program starts on the computer,
+
+00:02:39.472 --> 00:02:42.908
+first of all, it is loaded into the computer's memory.
+
+00:02:43.258 --> 00:02:46.741
+A computer can load many programs in its memory.
+
+00:02:48.591 --> 00:02:53.525
+Faster the memory of the computer is, faster is the speed of opening of the
+
+00:02:53.525 --> 00:02:54.117
+programs.
+
+00:02:55.967 --> 00:02:57.128
+Example
+
+00:02:57.478 --> 00:03:02.075
+Now, we will learn about memory and various storage devices.
+
+00:03:03.925 --> 00:03:05.458
+TYPES OF MEMORY
+
+00:03:05.808 --> 00:03:09.848
+The computer memory can be classified into the following types:
+
+00:03:11.698 --> 00:03:13.091
+Primary memory
+
+00:03:13.441 --> 00:03:14.835
+Secondary memory
+
+00:03:16.685 --> 00:03:19.425
+Primary or Internal memory
+
+00:03:19.775 --> 00:03:24.419
+Primary memory is also known as the internal or main memory.
+
+00:03:24.769 --> 00:03:28.298
+A computer cannot run without the primary memory.
+
+00:03:28.648 --> 00:03:34.565
+It is used to store data or information that the CPU needs to access directly and
+
+00:03:34.565 --> 00:03:35.150
+quickly.
+
+00:03:37.000 --> 00:03:40.529
+The Primary memory can be divided into two parts
+
+00:03:40.879 --> 00:03:43.712
+RAM (Random Access Memory)
+
+00:03:44.062 --> 00:03:46.662
+ROM (Read only Memory)
+
+00:03:48.512 --> 00:03:49.488
+RAM
+
+00:03:49.838 --> 00:03:54.900
+When we refer to the computer's primary memory, we actually refer to RAM.
+
+00:03:55.250 --> 00:03:59.197
+It is used by the computer to store data for processing.
+
+00:03:59.547 --> 00:04:04.052
+If the computer is switched off, the data in RAM will be lost.
+
+00:04:04.402 --> 00:04:08.256
+Hence, RAM is referred to as volatile memory.
+
+00:04:10.106 --> 00:04:11.174
+ROM
+
+00:04:11.524 --> 00:04:16.488
+It stores permanent instructions required for the proper functioning of a computer
+
+00:04:16.488 --> 00:04:16.911
+system.
+
+00:04:17.261 --> 00:04:21.302
+These instructions are stored by the manufacturer of the computer.
+
+00:04:21.652 --> 00:04:26.270
+ROM is a non-volatile memory, as data stored in it is not lost,
+
+00:04:26.270 --> 00:04:29.129
+even when the computer is switched off.
+
+00:04:30.979 --> 00:04:32.465
+Secondary Memory
+
+00:04:32.815 --> 00:04:36.205
+The primary memory is limited and temporary.
+
+00:04:36.555 --> 00:04:41.526
+Therefore, there is a need for secondary memory that can be used to store large
+
+00:04:41.526 --> 00:04:43.289
+amounts of data permanently.
+
+00:04:43.639 --> 00:04:48.143
+The data remains there even when the power to the computer is switched off.
+
+00:04:49.993 --> 00:04:54.033
+Some commonly used secondary storage device are as follows
+
+00:04:54.383 --> 00:04:55.684
+Hard Disk
+
+00:04:56.034 --> 00:04:57.566
+Compact Disc
+
+00:04:57.916 --> 00:05:01.214
+DVD (Digital Versatile Disk)
+
+00:05:01.564 --> 00:05:02.539
+Pen drive
+
+00:05:02.889 --> 00:05:04.282
+Memory Card
+
+00:05:06.132 --> 00:05:07.432
+Hard Disk
+
+00:05:07.782 --> 00:05:11.312
+A hard disk is the main secondary storage device.
+
+00:05:11.662 --> 00:05:15.748
+A hard disk is a device fixed inside the CPU box.
+
+00:05:16.098 --> 00:05:18.746
+It can store a huge amount of data.
+
+00:05:20.596 --> 00:05:24.636
+All the work done on a computer can be stored on a hard disk.
+
+00:05:24.986 --> 00:05:29.165
+We can read and write data on this device any number of times.
+
+00:05:31.015 --> 00:05:32.780
+TYPES OF HARD DISKS
+
+00:05:33.130 --> 00:05:36.102
+Let us see different types of hard disks.
+
+00:05:37.952 --> 00:05:39.810
+INTERNAL HARD DISK
+
+00:05:40.160 --> 00:05:45.175
+The internal hard disk is the main secondary storage device that is permanently
+
+00:05:45.175 --> 00:05:47.079
+installed inside the computer.
+
+00:05:47.429 --> 00:05:52.423
+It can store a huge amount of data that includes the operating system,
+
+00:05:52.423 --> 00:05:56.275
+application programs and other data, including images,
+
+00:05:56.275 --> 00:05:59.272
+documents, music and videos on a computer.
+
+00:05:59.622 --> 00:06:04.579
+The hard disk is usually given a label such as C:
+
+00:06:04.579 --> 00:06:08.120
+or D: called as C drive or D drive.
+
+00:06:09.970 --> 00:06:11.828
+EXTERNAL HARD DISK
+
+00:06:12.178 --> 00:06:18.029
+An external hard disk is a removable hard disk that connects to a computer through a
+
+00:06:18.029 --> 00:06:19.004
+USB connector.
+
+00:06:19.354 --> 00:06:24.578
+You can plug in an external hard disk into multiple computers and use it as a
+
+00:06:24.578 --> 00:06:26.274
+removable storage device.
+
+00:06:26.624 --> 00:06:32.150
+An external hard disk is, however, slower than an internal hard disk.
+
+00:06:34.000 --> 00:06:35.533
+CD
+
+00:06:35.883 --> 00:06:39.087
+A compact disc is a type of optical media.
+
+00:06:39.437 --> 00:06:43.152
+It can store up to 700 MB of data.
+
+00:06:43.502 --> 00:06:48.895
+These are circular in shape and are used mainly for storing audio-visual data in
+
+00:06:48.895 --> 00:06:49.772
+digital form.
+
+00:06:51.622 --> 00:06:53.108
+DVD
+
+00:06:53.458 --> 00:06:59.891
+DVD is another type of optical media used for storing digital data such as videos,
+
+00:06:59.891 --> 00:07:01.538
+movies and softwares.
+
+00:07:01.888 --> 00:07:07.415
+It is similar to a CD, but it can store ten times more data than a CD.
+
+00:07:07.765 --> 00:07:12.827
+The video quality of a DVD is also much better than that of a CD.
+
+00:07:14.677 --> 00:07:15.745
+Pendrive
+
+00:07:16.095 --> 00:07:21.668
+A pendrive is a storage device which is small in size and can be easily carried in a
+
+00:07:21.668 --> 00:07:22.132
+pocket.
+
+00:07:22.482 --> 00:07:24.897
+It can store large amounts of data.
+
+00:07:25.247 --> 00:07:30.673
+It is mostly used to transfer data quickly and efficiently from one computer to
+
+00:07:30.673 --> 00:07:31.841
+another computer.
+
+00:07:32.191 --> 00:07:38.024
+It has to be inserted into a computer's USB port to store or retrieve information
+
+00:07:38.024 --> 00:07:38.600
+from it.
+
+00:07:40.450 --> 00:07:41.843
+Memory Card
+
+00:07:42.193 --> 00:07:46.605
+A memory card is a very small compact storage device.
+
+00:07:46.955 --> 00:07:50.494
+It is mainly used in cameras, music players,
+
+00:07:50.494 --> 00:07:54.435
+and smartphones to store pictures, songs, movies,
+
+00:07:54.435 --> 00:07:54.757
+etc.
+
+00:07:56.607 --> 00:07:58.093
+MEMORY UNITS
+
+00:07:58.443 --> 00:08:03.575
+Data stored in the memory is measured in the units such as bits,
+
+00:08:03.575 --> 00:08:08.706
+bytes, kilobytes, megabytes, gigabytes, terabytes and petabytes.
+
+00:08:09.056 --> 00:08:16.022
+Bit: A bit (short for binary digit) is the smallest unit of data in a computer.
+
+00:08:16.372 --> 00:08:21.016
+A bit has a single binary value, either 0 or 1.
+
+00:08:22.866 --> 00:08:26.024
+Byte: Combination of 8 bits.
+
+00:08:26.374 --> 00:08:31.698
+One byte stores one character such as any letter 'k',
+
+00:08:31.698 --> 00:08:35.616
+'a' or any other symbol like @, $, etc.
+
+00:08:37.466 --> 00:08:38.441
+Nibble
+
+00:08:38.791 --> 00:08:42.645
+Half a byte (four bits) is called Nibble.
+
+00:08:42.995 --> 00:08:48.697
+The bits in a byte are normally numbered from zero to seven using the convention as
+
+00:08:48.697 --> 00:08:49.590
+shown below :
+
+00:08:51.440 --> 00:08:53.622
+MEASURING THE COMPUTER'S MEMORY
+
+00:08:53.972 --> 00:08:56.945
+One file can be of thousands of bytes.
+
+00:08:57.295 --> 00:09:00.745
+So, instead of using bytes to measure data,
+
+00:09:00.745 --> 00:09:04.517
+we can also use higher units such as kilobytes,
+
+00:09:04.517 --> 00:09:08.208
+megabytes, gigabytes, terabytes and petabytes.
+
+00:09:08.558 --> 00:09:13.063
+Both computer memory and disk space are measured in these units.
+
+00:09:14.913 --> 00:09:19.510
+1 Bit = Binary Digit (0 or 1)
+
+00:09:19.860 --> 00:09:22.600
+1 Byte = 8 Bits
+
+00:09:22.950 --> 00:09:27.362
+1024 Bytes = 1 Kilo Byte
+
+00:09:27.712 --> 00:09:33.517
+1024 Kilo Bytes (KB) = 1 Mega Byte
+
+00:09:33.867 --> 00:09:39.672
+1024 Mega Bytes (MB) = 1 Giga Byte
+
+00:09:41.522 --> 00:09:47.466
+1024 Giga Bytes (GB) = 1 Tera Byte
+
+00:09:47.816 --> 00:09:53.761
+1024 Tera Bytes (TB) = 1 Peta Byte
+
+00:09:54.111 --> 00:09:59.916
+1024 Peta Bytes (PB) = 1 Exa Byte
+
+00:10:00.266 --> 00:10:06.117
+1024 Exa Bytes (EB) = 1 Zetta Byte
+
+00:10:06.467 --> 00:10:12.643
+1024 Zetta Bytes (ZB) = 1 Yotta Byte
+
+00:10:14.493 --> 00:10:19.555
+You enter data and instruction into the computer using input devices.
+
+00:10:19.905 --> 00:10:25.292
+The data and instructions are stored inside the computer in some storage devices.
+
+00:10:25.642 --> 00:10:30.054
+Primary memory and secondary memory are the two types of memory.
+
+00:10:30.404 --> 00:10:38.438
+Some commonly used secondary devices are Hard disk, Pen drive, DVD, CD, etc.
+
+00:10:38.788 --> 00:10:42.968
+Primary memory is of two types- RAM and ROM.
+
+00:10:43.318 --> 00:10:47.498
+The data stored on the computers is handled in terms of bits.

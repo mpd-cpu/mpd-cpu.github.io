@@ -1,0 +1,70 @@
+WEBVTT
+
+00:00:00.600 --> 00:00:02.132
+TYPES OF MEMORY
+
+00:00:02.482 --> 00:00:06.523
+The computer memory can be classified into the following types:
+
+00:00:08.373 --> 00:00:09.766
+Primary memory
+
+00:00:10.116 --> 00:00:11.509
+Secondary memory
+
+00:00:13.359 --> 00:00:16.099
+Primary or Internal memory
+
+00:00:16.449 --> 00:00:21.093
+Primary memory is also known as the internal or main memory.
+
+00:00:21.443 --> 00:00:24.973
+A computer cannot run without the primary memory.
+
+00:00:25.323 --> 00:00:31.240
+It is used to store data or information that the CPU needs to access directly and
+
+00:00:31.240 --> 00:00:31.824
+quickly.
+
+00:00:33.674 --> 00:00:37.204
+The Primary memory can be divided into two parts
+
+00:00:37.554 --> 00:00:40.386
+RAM (Random Access Memory)
+
+00:00:40.736 --> 00:00:43.337
+ROM (Read only Memory)
+
+00:00:45.187 --> 00:00:46.162
+RAM
+
+00:00:46.512 --> 00:00:51.574
+When we refer to the computer's primary memory, we actually refer to RAM.
+
+00:00:51.924 --> 00:00:55.872
+It is used by the computer to store data for processing.
+
+00:00:56.222 --> 00:01:00.726
+If the computer is switched off, the data in RAM will be lost.
+
+00:01:01.076 --> 00:01:04.931
+Hence, RAM is referred to as volatile memory.
+
+00:01:06.781 --> 00:01:07.849
+ROM
+
+00:01:08.199 --> 00:01:13.162
+It stores permanent instructions required for the proper functioning of a computer
+
+00:01:13.162 --> 00:01:13.586
+system.
+
+00:01:13.936 --> 00:01:17.976
+These instructions are stored by the manufacturer of the computer.
+
+00:01:18.326 --> 00:01:22.944
+ROM is a non-volatile memory, as data stored in it is not lost,
+
+00:01:22.944 --> 00:01:25.803
+even when the computer is switched off.
